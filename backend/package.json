@@ -1,0 +1,25 @@
+{
+  "name": "ai-summarizer-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.71",
+    "@langchain/groq": "^0.2.3",
+    "chardet": "^2.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "langchain": "^0.2.19",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.14",
+    "openai": "^4.57.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
